@@ -1,1 +1,1 @@
-puts "Hola, mundo"
+puts "Hello, #{ARGV.first}!"
